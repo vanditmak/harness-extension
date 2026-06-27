@@ -1,0 +1,10 @@
+.vscode/**
+src/**
+webview/**
+node_modules/**
+esbuild.js
+vite.config.ts
+tsconfig.json
+**/*.map
+**/*.ts
+!dist/**
